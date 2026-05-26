@@ -1,0 +1,67 @@
+.todo-item{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:22px;
+
+  border-radius:20px;
+
+  background:
+  rgba(255,255,255,0.08);
+
+  border:1px solid rgba(255,255,255,0.06);
+
+  transition:0.3s ease;
+}
+
+.todo-item:hover{
+
+  transform:translateY(-4px);
+
+  background:
+  rgba(255,255,255,0.12);
+}
+
+.todo-item p{
+
+  color:white;
+
+  font-size:1rem;
+
+  font-weight:500;
+
+  cursor:pointer;
+}
+
+.completed{
+
+  text-decoration:line-through;
+
+  opacity:0.5;
+}
+
+.todo-item button{
+
+  padding:12px 18px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #ef4444,
+    #dc2626
+  );
+
+  color:white;
+
+  cursor:pointer;
+
+  font-weight:600;
+}

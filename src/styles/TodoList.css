@@ -1,0 +1,19 @@
+.todo-list{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:20px;
+}
+
+.empty-text{
+
+  text-align:center;
+
+  color:#cbd5e1;
+
+  font-size:1.4rem;
+
+  padding:40px 0;
+}
